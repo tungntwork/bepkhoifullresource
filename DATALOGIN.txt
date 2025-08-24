@@ -1,0 +1,2 @@
+acc: admin@example.com
+pass: admin@123

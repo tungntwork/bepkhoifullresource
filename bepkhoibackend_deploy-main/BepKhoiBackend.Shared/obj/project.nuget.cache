@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "4SRMSEu5qwc=",
+  "success": true,
+  "projectFilePath": "E:\\PROJECT_FINAL\\bepkhoibackend_deploy-main\\BepKhoiBackend.Shared\\BepKhoiBackend.Shared.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Thanh Tung\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\6.0.36\\microsoft.windowsdesktop.app.ref.6.0.36.nupkg.sha512",
+    "C:\\Users\\Thanh Tung\\.nuget\\packages\\microsoft.netcore.app.ref\\6.0.36\\microsoft.netcore.app.ref.6.0.36.nupkg.sha512",
+    "C:\\Users\\Thanh Tung\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\6.0.36\\microsoft.aspnetcore.app.ref.6.0.36.nupkg.sha512"
+  ],
+  "logs": []
+}
